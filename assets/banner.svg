@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Samin Yeasar Rubai — Computer Science Student and Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a14"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#071826"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6f6ff"/>
+      <stop offset="0.35" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#a5f3fc"/>
+      <stop offset="0.75" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e6f6ff"/>
+      <animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.07"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <rect x="14" y="14" width="1172" height="312" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="14" y="14" width="1172" height="44" rx="18" fill="#0b1220" fill-opacity="0.65"/>
+  <circle cx="44" cy="36" r="7" fill="#f87171"/>
+  <circle cx="70" cy="36" r="7" fill="#facc15"/>
+  <circle cx="96" cy="36" r="7" fill="#34d399"/>
+  <text x="130" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#7dd3fc" letter-spacing="3">RUBAI.SYS — PROFILE</text>
+  <circle cx="1042" cy="36" r="6" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1058" y="42" font-family="ui-monospace, monospace" font-size="15" fill="#a7f3d0" letter-spacing="2">ONLINE</text>
+
+  <!-- drifting particles -->
+  <g fill="#22d3ee">
+    <circle cx="120" cy="250" r="3" opacity="0.8"><animate attributeName="cy" values="250;210;250" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0.2;0.8" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="120" r="2.5" opacity="0.6"><animate attributeName="cy" values="120;90;120" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="980" cy="110" r="3" opacity="0.7"><animate attributeName="cy" values="110;145;110" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0.2;0.7" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="240" r="2.5" opacity="0.6"><animate attributeName="cy" values="240;205;240" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="270" r="2" opacity="0.5"><animate attributeName="cy" values="270;240;270" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="285" r="2" opacity="0.5"><animate attributeName="cy" values="285;255;285" dur="8.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="600" y="158" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="1" fill="url(#shimmer)" filter="url(#glow)">SAMIN YEASAR RUBAI</text>
+  <text x="600" y="202" text-anchor="middle" font-family="ui-monospace, monospace" font-size="21" letter-spacing="5" fill="#a5f3fc">COMPUTER SCIENCE STUDENT · SOFTWARE DEVELOPER</text>
+  <text x="600" y="240" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#c9d1d9">I build web and mobile products, compete in hackathons, and turn ideas into software people can actually use.</text>
+
+  <!-- particle wave -->
+  <path d="M0 300 Q 150 268 300 300 T 600 300 T 900 300 T 1200 300" fill="none" stroke="url(#wave)" stroke-width="2.5">
+    <animate attributeName="d" values="M0 300 Q 150 268 300 300 T 600 300 T 900 300 T 1200 300;M0 300 Q 150 332 300 300 T 600 300 T 900 300 T 1200 300;M0 300 Q 150 268 300 300 T 600 300 T 900 300 T 1200 300" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 314 Q 200 292 400 314 T 800 314 T 1200 314" fill="none" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.5">
+    <animate attributeName="d" values="M0 314 Q 200 292 400 314 T 800 314 T 1200 314;M0 314 Q 200 336 400 314 T 800 314 T 1200 314;M0 314 Q 200 292 400 314 T 800 314 T 1200 314" dur="9s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- scanline -->
+  <rect x="14" y="58" width="1172" height="2" fill="#22d3ee" opacity="0.18">
+    <animate attributeName="y" values="58;322;58" dur="11s" repeatCount="indefinite"/>
+  </rect>
+</svg>
