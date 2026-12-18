@@ -12,21 +12,9 @@
 
 ![Production palette](assets/cine-palette.svg)
 
-─────── ◇ ───────
-
-![Featured reel](assets/cine-reel.svg)
 
 </div>
 
-| Project | Scene |
-|---|---|
-| **[DueMate](https://github.com/Rubai106/DueMate)** | Bangla-enabled trade-credit workflow for FMCG distributors — 1,143 tests, [live demo](https://duemate-5gbr.onrender.com) |
-| **[GEONEXSER](https://github.com/Rubai106/GEONEXSER)** | Evidence-first Earth observation around NASA–ISRO NISAR data — NASA Space Apps 2026 |
-| **[StudyRunway](https://github.com/Rubai106/StudyRunway)** | Student-finance planning agent for international study — FinTechathon 2026 |
-| **[DevCollab](https://github.com/Rubai106/dev-collab-platform)** | Developer workspace — Kanban, team invites, real-time chat |
-| **[CivicShield](https://github.com/Rubai106/CivicShield)** | Community incident reporting with evidence and authority dashboards |
-| **[NeuroTrack](https://github.com/Rubai106/NeuroTrack)** | AI-assisted study optimization |
-| **[SchemeConnect](https://github.com/Rubai106/SchemeConnect)** | Welfare-scheme administration prototype |
 
 <div align="center">
 
