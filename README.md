@@ -8,12 +8,6 @@
 
 <div align="center">
 
-![The point of view](assets/cine-pov.svg)
-
-</div>
-
-<div align="center">
-
 ─────── ◇ ───────
 
 ![In the current cut — now building DueMate](assets/cine-now.svg)
