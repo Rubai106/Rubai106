@@ -6,18 +6,11 @@
 
 </div>
 
-## The point of view
+<div align="center">
 
-> Small teams, ambitious ideas, and useful collaborations.
+![The point of view](assets/cine-pov.svg)
 
-I build web and mobile products, compete in hackathons, and turn ideas into software people can actually use. My projects span Bangla-first digital products, applied AI, web and Android development, safety-focused tools, Earth observation, and human-computer interaction.
-
-| Profile | |
-|---|---|
-| **Role** | Computer Science Student · Software Developer |
-| **Based** | Dhaka, Bangladesh |
-| **Focus** | Applied AI · Android · HCI · Earth observation |
-| **Stats** | 21 public projects · 1,848 contributions · 18 stars |
+</div>
 
 <div align="center">
 
