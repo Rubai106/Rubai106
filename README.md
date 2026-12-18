@@ -21,9 +21,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=rubai106&theme=github-dark&mode=dark" alt="Samin Yeasar Rubai's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=rubai106&theme=github-dark&mode=dark" alt="rubai106's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 
@@ -45,11 +42,13 @@
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/samin-yeasar-rubai/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:samin.yeasar.rubai@g.bracu.ac.bd" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=rubai106&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rubai106&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=rubai106&theme=github-dark&mode=dark" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rubai106/Rubai106/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rubai106/Rubai106/output/snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rubai106/Rubai106/output/snake-dark.svg" />
+  </picture>
+</p>
 
 <div align="center">
   <!---->
