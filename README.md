@@ -3,11 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 🎓 Computer Science undergraduate at **BRAC University**, Dhaka
-- 💡 I build web and mobile products, compete in hackathons, and turn ideas into software people can actually use
-- 🌱 Working across **Bangla-first products, applied AI, Android, Earth observation, and accessibility research**
-- 🔭 Thesis: AR wearables for Deaf/Hard-of-Hearing ambient sound awareness
-- 📫 Open to software engineering internships, hackathons, and research collaborations — [portfolio](https://rubai-portfolio-swart.vercel.app)
+- 💡 Computer Science student at BRAC University building web and mobile products people can actually use.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
