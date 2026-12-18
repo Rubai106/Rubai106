@@ -21,11 +21,17 @@ I build web and mobile products, compete in hackathons, and turn ideas into soft
 
 <div align="center">
 
+─────── ◇ ───────
+
 ![In the current cut — now building DueMate](assets/cine-now.svg)
 
 *The ideas, experiments, and decisions moving the work forward.*
 
+─────── ◇ ───────
+
 ![Production palette](assets/cine-palette.svg)
+
+─────── ◇ ───────
 
 ![Featured reel](assets/cine-reel.svg)
 
@@ -45,6 +51,8 @@ I build web and mobile products, compete in hackathons, and turn ideas into soft
 
 **21 public projects · 18 stars · 1,848 contributions · 77 active days**
 
+─────── ◇ ───────
+
 ### Contribution trail
 
 <picture>
@@ -53,13 +61,11 @@ I build web and mobile products, compete in hackathons, and turn ideas into soft
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rubai106/Rubai106/output/snake-dark.svg">
 </picture>
 
+─────── ◇ ───────
+
 ![Play the next move](assets/cine-chess.svg)
 
-## The next scene
-
-*Keep the story moving.*
-
-Open to software engineering internships, hackathons, and research collaborations.
+![The next scene — keep the story moving](assets/cine-closing.svg)
 
 [Portfolio](https://rubai-portfolio-swart.vercel.app) · [LinkedIn](https://www.linkedin.com/in/samin-yeasar-rubai/) · [Email](mailto:samin.yeasar.rubai@g.bracu.ac.bd)
 

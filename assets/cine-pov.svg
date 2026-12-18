@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<rect width="1200" height="380" fill="#050807"/>
+<text x="64" y="64" font-family="Georgia,serif" font-size="38" fill="#ecfdf5">The point of view</text>
+<text x="64" y="140" font-family="Georgia,serif" font-size="30" font-style="italic" fill="#6ee7b7">“Small teams, ambitious ideas,</text>
+<text x="64" y="182" font-family="Georgia,serif" font-size="30" font-style="italic" fill="#6ee7b7">and useful collaborations.”</text>
+<text x="64" y="240" font-family="Segoe UI,sans-serif" font-size="19" fill="#cbd5e1">I build web and mobile products, compete in hackathons, and</text>
+<text x="64" y="270" font-family="Segoe UI,sans-serif" font-size="19" fill="#cbd5e1">turn ideas into software people can actually use.</text>
+<text x="64" y="314" font-family="Segoe UI,sans-serif" font-size="19" fill="#cbd5e1">Bangla-first products · applied AI · Android · Earth</text>
+<text x="64" y="344" font-family="Segoe UI,sans-serif" font-size="19" fill="#cbd5e1">observation · accessibility research.</text>
+<rect x="760" y="40" width="376" height="300" rx="14" fill="#071410" stroke="#134e4a" stroke-width="2"/>
+<text x="796" y="92" font-family="ui-monospace,monospace" font-size="15" letter-spacing="5" fill="#6ee7b7">PROFILE</text>
+<g font-family="Segoe UI,sans-serif" font-size="19" fill="#ecfdf5">
+<text x="796" y="140">Role</text><text x="796" y="168" fill="#cbd5e1">Software Developer</text>
+<text x="796" y="212">Based</text><text x="796" y="240" fill="#cbd5e1">Dhaka, Bangladesh</text>
+<text x="796" y="284">Focus</text><text x="796" y="312" fill="#cbd5e1">Applied AI · Android · HCI</text></g></svg>

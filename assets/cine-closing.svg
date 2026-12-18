@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#022c22"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<text x="600" y="84" text-anchor="middle" font-family="ui-monospace,monospace" font-size="16" letter-spacing="7" fill="#6ee7b7">THE NEXT SCENE</text>
+<text x="600" y="142" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#ecfdf5">Keep the story moving.</text>
+<text x="600" y="192" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="19" fill="#d1fae5">Open to software engineering internships, hackathons, and research collaborations.</text>
+<g font-family="ui-monospace,monospace" font-size="16" fill="#ecfdf5">
+<rect x="330" y="222" width="160" height="40" rx="20" fill="#000" fill-opacity=".35" stroke="#6ee7b7"/><text x="410" y="248" text-anchor="middle">Portfolio</text>
+<rect x="520" y="222" width="160" height="40" rx="20" fill="#000" fill-opacity=".35" stroke="#6ee7b7"/><text x="600" y="248" text-anchor="middle">LinkedIn</text>
+<rect x="710" y="222" width="160" height="40" rx="20" fill="#000" fill-opacity=".35" stroke="#6ee7b7"/><text x="790" y="248" text-anchor="middle">Email</text></g></svg>
