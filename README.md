@@ -1,18 +1,12 @@
 <div align="center">
 
-![Samin Yeasar Rubai — editorial profile](assets/cine-hero.svg)
+![Samin Yeasar Rubai — editorial profile](assets/cine-hero-v2.svg)
 
 ![SAMIN RUBAI](assets/cine-ascii.svg)
 
 </div>
 
 <div align="center">
-
-─────── ◇ ───────
-
-![In the current cut — now building DueMate](assets/cine-now.svg)
-
-*The ideas, experiments, and decisions moving the work forward.*
 
 ─────── ◇ ───────
 
@@ -50,7 +44,7 @@
 
 ─────── ◇ ───────
 
-![Play the next move](assets/cine-chess.svg)
+![Play the next move](assets/cine-chess-v2.svg)
 
 ![The next scene — keep the story moving](assets/cine-closing.svg)
 
