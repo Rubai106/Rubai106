@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<rect width="1200" height="220" fill="#030712"/><rect x="24" y="24" width="1152" height="172" rx="14" fill="#071410" stroke="#134e4a" stroke-width="2"/>
+<text x="64" y="82" font-family="ui-monospace,monospace" font-size="17" letter-spacing="4" fill="#6ee7b7">IN THE CURRENT CUT</text>
+<text x="64" y="132" font-family="Georgia,serif" font-size="40" fill="#ecfdf5">Now building: DueMate</text>
+<rect x="470" y="104" width="14" height="34" fill="#6ee7b7"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<text x="64" y="168" font-family="ui-monospace,monospace" font-size="16" fill="#94a3b8">Bangla-first trade-credit resolution · Congress finalist · pitch 26 Dec</text>
+<polyline points="760,160 820,140 880,150 940,115 1000,125 1060,90 1120,100" fill="none" stroke="#6ee7b7" stroke-width="3">
+<animate attributeName="stroke-dasharray" values="0 600;600 0" dur="4s" repeatCount="indefinite"/></polyline>
+<text x="1120" y="70" text-anchor="end" font-family="ui-monospace,monospace" font-size="16" fill="#6ee7b7">1,848 contributions</text></svg>
